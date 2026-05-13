@@ -1,0 +1,22 @@
+begin
+    entero x, y, z;
+    real a, b;
+
+    x := 5;
+    y := 3;
+    z := x + y * 2;
+    a := 2.5;
+    b := a * 3.0;
+
+    if (z > 10)
+        x := x + 1;
+        y := y * 2
+    else
+        x := x - 1
+    end;
+
+    while (y < 20)
+        y := y + 1;
+        z := z - 1
+    endwhile
+end
